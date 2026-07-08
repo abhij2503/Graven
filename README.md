@@ -10,7 +10,7 @@
 
 ---
 
-Graven is an AI-based binary scanner that detects stack buffer overflow vulnerabilities in compiled programs without needing the source code. It reverse-engineers the binary, reasons about each function with a local language model, and when the source is available it automatically applies a fix, recompiles, and re-analyzes to verify that the vulnerability is resolved.
+Graven is an AI-powered reverse engineering assistant that detects stack buffer overflow vulnerabilities directly from compiled binaries without requiring source code. It reverse-engineers the binary, reasons about each function with a local language model, and when the source is available it automatically applies a fix, recompiles, and re-analyzes to verify that the vulnerability is resolved.
 
 <p align="center">
   <img src="screenshots/graven_greeting.png" alt="Graven greeting" width="600"/>
