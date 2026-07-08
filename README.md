@@ -13,7 +13,7 @@
 Graven is an AI-powered reverse engineering assistant that detects stack buffer overflow vulnerabilities directly from compiled binaries without requiring source code. It reverse-engineers the binary, reasons about each function with a local language model, and when the source is available it automatically applies a fix, recompiles, and re-analyzes to verify that the vulnerability is resolved.
 
 <p align="center">
-  <img src="screenshots/graven_greeting.png" alt="Graven greeting" width="600"/>
+  <img src="Screenshots/graven_greeting.png" alt="Graven greeting" width="600"/>
 </p>
 
 ## What It Does
@@ -41,7 +41,7 @@ Graven is an AI-powered reverse engineering assistant that detects stack buffer 
 Graven was validated on a real documented CVE in production software.
 
 <p align="center">
-  <img src="screenshots/graven_session2.png" alt="ncompress CVE detection" width="700"/>
+  <img src="Screenshots/graven_session2.png" alt="ncompress CVE detection" width="700"/>
 </p>
 
 ## Environment
@@ -123,7 +123,7 @@ graven> exit
 If the source is available, Graven runs the full find, fix, and verify loop. If not, it detects the vulnerability and suggests a fix.
 
 <p align="center">
-  <img src="screenshots/graven_session1.png" alt="Interactive session" width="700"/>
+  <img src="Screenshots/graven_session1.png" alt="Interactive session" width="700"/>
 </p>
 
 ## Project Structure
@@ -133,7 +133,7 @@ graven/
   src/                 Core code (driver, LLM, orchestrator, fix-verify, eval, voice)
   corpus/              13 test binaries with sources and answer key
   realworld/           External test binaries (hackme, ncompress)
-  screenshots/         Demo and result screenshots
+  Screenshots/         Demo and result screenshots
   architecture.png     Pipeline diagram
   graven               Launcher
   owl_cropped.png      Mascot
